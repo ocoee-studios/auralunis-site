@@ -22,3 +22,6 @@ img,svg{max-width:100%}.hero>* ,.explorer>*,.privacy>*,.faq>*,.lifetime>*,.welln
 
 .nav-get{position:relative}.nav-get>.button.small{cursor:pointer;border:0;background:#f5f1e920;color:#e8dcc4;font-size:11px;padding:9px 12px;border-radius:7px}.nav-stores{display:none;position:absolute;right:0;top:calc(100% + 8px);background:#0f1a2e;border:1px solid #2a3a52;border-radius:12px;box-shadow:0 12px 32px #00000060;padding:8px;min-width:170px;z-index:10;flex-direction:column;gap:4px}.nav-get.open .nav-stores{display:flex}.nav-stores a{display:block;padding:11px 16px;border-radius:8px;font-size:13px;font-weight:600;color:#d4cbb4;white-space:nowrap;transition:background .15s}.nav-stores a:hover{background:#1a2a42}
 @media(max-width:800px){.nav-get{width:100%}.nav-get>.button.small{width:100%;text-align:center}.nav-stores{position:static;border:0;box-shadow:none;padding:4px 0 0;min-width:0;background:transparent}.nav-get.open .nav-stores{display:flex}}
+/* The hero's decorative orbit rings are wider than their box; without this they pushed the page
+   sideways between about 768px and 1440px wide. `hidden` is the fallback for browsers without `clip`. */
+main{overflow-x:hidden;overflow-x:clip}
